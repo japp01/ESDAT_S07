@@ -1,0 +1,8 @@
+C:\Users\UPN\Documents\T1\s7\bin\Debug\s7.exe.config
+C:\Users\UPN\Documents\T1\s7\bin\Debug\s7.exe
+C:\Users\UPN\Documents\T1\s7\bin\Debug\s7.pdb
+C:\Users\UPN\Documents\T1\s7\obj\Debug\s7.csproj.AssemblyReference.cache
+C:\Users\UPN\Documents\T1\s7\obj\Debug\s7.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Documents\T1\s7\obj\Debug\s7.exe
+C:\Users\UPN\Documents\T1\s7\obj\Debug\s7.pdb
+C:\Users\UPN\Documents\T1\s7\obj\Debug\s7.exe.config
